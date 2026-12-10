@@ -1,0 +1,59 @@
+# STORYFORGE AI — PROJECT BLUEPRINT
+
+## 1. Project Objective
+Build an AI-powered automated storytime video editor that converts raw audio recordings into polished YouTube videos with minimal manual editing.
+
+## 2. Target Users
+Initially, this is a personal tool for creating faceless YouTube storytelling videos.
+
+## 3. Input
+- 3–4 raw audio recordings.
+- Optional story script.
+- Preferred video style.
+- Optional background music.
+
+## 4. Audio Processing
+- Transcribe all recordings.
+- Identify alternate takes and repeated sentences.
+- Detect mistakes, unwanted silence and background noise.
+- Select the best audio segments.
+- Stitch the selected segments together.
+- Preserve natural pauses and storytelling emotions.
+- Generate a clean narration.
+- Allow manual review and corrections.
+
+## 5. Video Processing
+- Understand the narration and divide it into scenes.
+- Search for relevant licensed footage.
+- Add suitable cinematic clips.
+- Generate synchronized subtitles.
+- Add background music and sound effects.
+- Add transitions and visual effects.
+
+## 6. Branding
+- Custom intro.
+- Like animation.
+- Subscribe animation.
+- Share animation.
+- Custom outro.
+
+## 7. Output
+- 1080p MP4 video.
+- Clean narration audio.
+- Subtitle file.
+- Editable project information.
+
+## 8. Development Approach
+Build one module at a time:
+1. Audio input.
+2. AI audio editor.
+3. Story analyzer.
+4. Footage finder.
+5. Video editor.
+6. Export manager.
+
+## 9. Development Strategy
+Use existing AI models and open-source editing tools. Do not train a model from scratch initially.
+
+## 10. Main Goal
+Reduce the time required to create a YouTube storytime video from hours of manual editing to a short upload-review-export workflow.

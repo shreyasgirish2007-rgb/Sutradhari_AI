@@ -1,0 +1,13 @@
+# Local data and machine-specific files
+01_Dataset/
+SUTRADHARI_DATASET_RAW/
+**/*dataset*/
+**/*datasets*/
+03_Processed_Audio/
+04_Video_Assets/
+05_FInal_Exports/
+07_Environment/
+Claude editing/
+.vscode/
+__pycache__/
+*.py[cod]

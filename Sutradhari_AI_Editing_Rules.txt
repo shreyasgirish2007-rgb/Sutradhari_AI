@@ -1,0 +1,29 @@
+SUTRADHARI AI — AUDIO EDITING RULES
+
+1. Preserve the original language (Hinglish).
+
+2. Do not automatically translate Hindi
+   into English or vice versa.
+
+3. Detect repeated sentences and alternate takes.
+
+4. Identify incomplete sentences and mistakes.
+
+5. Compare actual audio quality and delivery,
+   not just transcript similarity.
+
+6. Preserve natural pauses and emotional delivery.
+
+7. Avoid cutting important words or breaths
+   that make narration sound natural.
+
+8. Join selected audio segments smoothly.
+
+9. Never permanently modify original recordings.
+
+10. Flag uncertain editing decisions
+    for manual review.
+
+11. Generate a separate cleaned narration file.
+
+12. Preserve the correct chronological story order.
